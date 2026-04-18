@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nyx-purple: #c8b4ff;
+  --nyx-purple-dim: #9b7dff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0a0a;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #444; }
+
+/* Stripe Elements overrides */
+.StripeElement {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 12px 14px;
+  transition: border-color 0.15s;
+}
+.StripeElement--focus {
+  border-color: #c8b4ff;
+  box-shadow: 0 0 0 2px rgba(200, 180, 255, 0.1);
+}
+.StripeElement--invalid {
+  border-color: #ff6b6b;
+}
